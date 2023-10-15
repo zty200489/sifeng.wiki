@@ -1,0 +1,1 @@
+Welcome to the sifeng wiki! Sifeng is a quant research framework that provides implementations of different SOTA algorithms, including deep-learning algorithms, bayesian neural networks, tree models, math-based model and so on. It also provides easy to use data fetcher for quick testing.

@@ -14,7 +14,7 @@ The **stream tables** are data streams, most frequently along time. Raw text/new
 
 |Function Name|Table Type|Description|
 |:--:|:--:|:--|
-|[kline_day](https://github.com/zty200489/sifeng/wiki/WORK-IN-PROGRESS)|cross-sectional|Chinese A-share stock market kline (HLOC), day frequency data.|
+|[kline_day](https://github.com/zty200489/sifeng/wiki/sifeng.fetcher.kline_day)|cross-sectional|Chinese A-share stock market kline (HLOC), day frequency data.|
 |[indicator_day](https://github.com/zty200489/sifeng/wiki/WORK-IN-PROGRESS)|cross-sectional|Chinese A-share stock market indicators, day frequency data.|
 |[baisc_info](https://github.com/zty200489/sifeng/wiki/WORK-IN-PROGRESS)|static|The basic info of A-share stocks. eg. list-date, industry, name, etc.|
 

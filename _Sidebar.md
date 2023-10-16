@@ -3,4 +3,4 @@
 - [API Reference](https://github.com/zty200489/sifeng/wiki/API-Reference)
 
 ## Logs
-- [Update Log](https://github.com/zty200489/sifeng/wiki/Update-Log)
+- [Change Log](https://github.com/zty200489/sifeng/wiki/Change-Log)
